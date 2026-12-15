@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# ⚡ Zapret by Idlanymore
+# Zapret by Idlanymore
 
 ### Неофициальная сборка на основе проекта Zapret
 
