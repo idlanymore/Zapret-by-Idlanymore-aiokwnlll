@@ -1,0 +1,69 @@
+﻿=== ZAPRET TEST REPORT ===
+Zapret     : 2.0.0
+Started    : 2026-12-06 23:01:13 +05:00
+Test type  : standard
+IPSet      : loaded
+Configs    : 2 of 2 tested
+Targets    : 25 per config
+Windows    : Майкрософт Windows 11 Pro (build 26300)
+PowerShell : 5.1.26100.9818
+curl       : 8.22.0 (Windows) libcurl/8.22.0 Schannel zlib/1.3.2 WinIDN WinLDAP
+
+Config: general (ALT11 2.0.0).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 96 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 69 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 92 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  CloudflareDNS1111    :                                      | Ping: 55 ms
+  CloudflareDNS1001    :                                      | Ping: 1 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 75 ms
+  MinecraftWeb         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 113 ms
+  MinecraftAuth        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 111 ms
+  MinecraftTextures    : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 113 ms
+  MinecraftApi         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 114 ms
+  HypixelPing          :                                      | Ping: 49 ms
+  LunarMain            : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  LunarAuth            : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  LunarAssets          : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  LunarApi             : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT13 2.0.0).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 49 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 69 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 95 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 69 ms
+  YouTubeVideoRedirect : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 92 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  CloudflareDNS1111    :                                      | Ping: 49 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 69 ms
+  MinecraftWeb         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  MinecraftAuth        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  MinecraftTextures    : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  MinecraftApi         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  HypixelPing          :                                      | Ping: 49 ms
+  LunarMain            : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  LunarAuth            : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 70 ms
+  LunarAssets          : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  LunarApi             : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+=== ANALYTICS ===
+general (ALT11 2.0.0).bat : HTTP OK:  53, ERR:   6, UNSUP:   1, Ping OK:  23, Fail:   2
+general (ALT13 2.0.0).bat : HTTP OK:  30, ERR:  30, UNSUP:   0, Ping OK:  23, Fail:   2
+Best strategy: general (ALT11 2.0.0).bat

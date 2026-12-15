@@ -1,0 +1,48 @@
+# Never leave this file empty
+domain.example.abc
+
+# Spotify
+spotify.com
+www.spotify.com
+api.spotify.com
+login5.spotify.com
+encore.scdn.co
+gew1-spclient.spotify.com
+spclient.wg.spotify.com
+api-partner.spotify.com
+aet.spotify.com
+accounts.spotify.com
+open.spotify.com
+accounts.scdn.co
+gew1-dealer.spotify.com
+www-growth.scdn.co
+www.scdn.co
+i.scdn.co
+
+#LunarClient
+lunarclient.com
+lunarclientprod.com
+moonsworth.com
+minecraft.net
+mojang.com
+xboxlive.com
+live.com
+microsoftonline.com
+
+# Xbox
+login.live.com
+login.microsoftonline.com
+sisu.xboxlive.com
+user.auth.xboxlive.com
+xsts.auth.xboxlive.com
+api.minecraftservices.com
+
+# Discord
+discordapp.net
+media.discordapp.net
+cdn.discordapp.com
+images-ext-1.discordapp.net
+images-ext-2.discordapp.net
+discord.media
+discordapp.com
+discord.gg

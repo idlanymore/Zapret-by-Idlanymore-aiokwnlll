@@ -1,0 +1,469 @@
+﻿=== ZAPRET TEST REPORT ===
+Zapret     : 2.0.0
+Started    : 2026-12-06 22:21:36 +05:00
+Test type  : standard
+IPSet      : none
+Configs    : 24 of 24 tested
+Targets    : 16 per config
+Windows    : Майкрософт Windows 11 Pro (build 26300)
+PowerShell : 5.1.26100.9818
+curl       : 8.22.0 (Windows) libcurl/8.22.0 Schannel zlib/1.3.2 WinIDN WinLDAP
+
+Config: general (ALT).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 76 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 88 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 94 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 114 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 87 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 59 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  CloudflareDNS1111    :                                      | Ping: 66 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 77 ms
+  GoogleDNS8844        :                                      | Ping: 86 ms
+
+Config: general (ALT2).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 54 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 58 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 76 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 94 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 69 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 69 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 53 ms
+  CloudflareDNS1111    :                                      | Ping: 56 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 68 ms
+  GoogleDNS8844        :                                      | Ping: 71 ms
+
+Config: general (ALT3).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 76 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 94 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 66 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 106 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 77 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  CloudflareDNS1111    :                                      | Ping: 49 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 68 ms
+  GoogleDNS8844        :                                      | Ping: 72 ms
+
+Config: general (ALT4).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 53 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 57 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 57 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 73 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 102 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 92 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 69 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 76 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 62 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 58 ms
+  CloudflareDNS1111    :                                      | Ping: 53 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 73 ms
+
+Config: general (ALT5).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 58 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 61 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:OK    TLS1.3:OK    | Ping: 107 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 99 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 81 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 86 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 73 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 78 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 62 ms
+  CloudflareDNS1111    :                                      | Ping: 73 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 87 ms
+  GoogleDNS8844        :                                      | Ping: Timeout
+
+Config: general (ALT6).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 77 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 103 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 80 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 83 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 110 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 99 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 87 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 99 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 117 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 63 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 103 ms
+  CloudflareDNS1111    :                                      | Ping: 102 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: Timeout
+  GoogleDNS8844        :                                      | Ping: 127 ms
+
+Config: general (ALT7).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 57 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 78 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 55 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 109 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 94 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 66 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 89 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 84 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 74 ms
+  CloudflareDNS1111    :                                      | Ping: 81 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 81 ms
+  GoogleDNS8844        :                                      | Ping: 96 ms
+
+Config: general (ALT8).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 95 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 95 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 104 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 96 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 147 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 141 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 115 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 118 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 88 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 148 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 54 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 90 ms
+  CloudflareDNS1111    :                                      | Ping: 62 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 66 ms
+  GoogleDNS8844        :                                      | Ping: 77 ms
+
+Config: general (ALT9).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 73 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 85 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 79 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 71 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 125 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 123 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 89 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 128 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 79 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 111 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 78 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 86 ms
+  CloudflareDNS1111    :                                      | Ping: 113 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 88 ms
+  GoogleDNS8844        :                                      | Ping: 136 ms
+
+Config: general (ALT10).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 88 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 105 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 78 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 117 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 79 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  CloudflareDNS1111    :                                      | Ping: 64 ms
+  CloudflareDNS1001    :                                      | Ping: 1 ms
+  GoogleDNS8888        :                                      | Ping: 75 ms
+  GoogleDNS8844        :                                      | Ping: 82 ms
+
+Config: general (ALT11).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 73 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 53 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 71 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 71 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 83 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 95 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 85 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 106 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 86 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 97 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 53 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 82 ms
+  CloudflareDNS1111    :                                      | Ping: 64 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 80 ms
+  GoogleDNS8844        :                                      | Ping: 81 ms
+
+Config: general (ALT12).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 53 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 58 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 57 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 98 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 106 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 91 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 140 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 92 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 58 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 57 ms
+  CloudflareDNS1111    :                                      | Ping: 49 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 71 ms
+
+Config: general (ALT13).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 73 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 104 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 114 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 89 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 130 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 86 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 111 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 77 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 93 ms
+  CloudflareDNS1111    :                                      | Ping: 74 ms
+  CloudflareDNS1001    :                                      | Ping: 2 ms
+  GoogleDNS8888        :                                      | Ping: 75 ms
+  GoogleDNS8844        :                                      | Ping: 99 ms
+
+Config: general (ALT14).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 61 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 56 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 66 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 60 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 103 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 102 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 78 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 127 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 78 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 90 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 59 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 74 ms
+  CloudflareDNS1111    :                                      | Ping: 74 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 80 ms
+  GoogleDNS8844        :                                      | Ping: Timeout
+
+Config: general (EXP).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 51 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 51 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 97 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 91 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 67 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 143 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 70 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 78 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 81 ms
+  CloudflareDNS1111    :                                      | Ping: 83 ms
+  CloudflareDNS1001    :                                      | Ping: 2 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 103 ms
+
+Config: general (FAKE TLS AUTO ALT).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 52 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 101 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 108 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 81 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 104 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 85 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 101 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 75 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 75 ms
+  CloudflareDNS1111    :                                      | Ping: 93 ms
+  CloudflareDNS1001    :                                      | Ping: 1 ms
+  GoogleDNS8888        :                                      | Ping: Timeout
+  GoogleDNS8844        :                                      | Ping: 119 ms
+
+Config: general (FAKE TLS AUTO ALT2).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 65 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 65 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 65 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 65 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:ERROR | Ping: 104 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 92 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 82 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 100 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 70 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 88 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 59 ms
+  CloudflareDNS1111    :                                      | Ping: 82 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 77 ms
+  GoogleDNS8844        :                                      | Ping: 96 ms
+
+Config: general (FAKE TLS AUTO ALT3).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 49 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 70 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 89 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 71 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 91 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 77 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 75 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 55 ms
+  CloudflareDNS1111    :                                      | Ping: 72 ms
+  CloudflareDNS1001    :                                      | Ping: 2 ms
+  GoogleDNS8888        :                                      | Ping: 79 ms
+  GoogleDNS8844        :                                      | Ping: 87 ms
+
+Config: general (FAKE TLS AUTO ALT4).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 49 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 51 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 51 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 75 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 86 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 66 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 92 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 74 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 76 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 60 ms
+  CloudflareDNS1111    :                                      | Ping: 71 ms
+  CloudflareDNS1001    :                                      | Ping: 1 ms
+  GoogleDNS8888        :                                      | Ping: 81 ms
+  GoogleDNS8844        :                                      | Ping: 87 ms
+
+Config: general (FAKE TLS AUTO).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 51 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 86 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 68 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 92 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 69 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 83 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 64 ms
+  CloudflareDNS1111    :                                      | Ping: 61 ms
+  CloudflareDNS1001    :                                      | Ping: 1 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 79 ms
+
+Config: general (SIMPLE FAKE ALT).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 51 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 87 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 86 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 91 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 97 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 74 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 87 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 55 ms
+  CloudflareDNS1111    :                                      | Ping: 63 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 78 ms
+
+Config: general (SIMPLE FAKE ALT2).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 51 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 100 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 90 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 100 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 97 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 71 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 103 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 72 ms
+  CloudflareDNS1111    :                                      | Ping: 61 ms
+  CloudflareDNS1001    :                                      | Ping: 1 ms
+  GoogleDNS8888        :                                      | Ping: 68 ms
+  GoogleDNS8844        :                                      | Ping: Timeout
+
+Config: general (SIMPLE FAKE).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 63 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 63 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 62 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 62 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 69 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 89 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 68 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 81 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:OK    TLS1.3:ERROR | Ping: 70 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 70 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 79 ms
+  CloudflareDNS1111    :                                      | Ping: 69 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 69 ms
+  GoogleDNS8844        :                                      | Ping: 91 ms
+
+Config: general.bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 53 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 55 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 50 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 76 ms
+  YouTubeShort         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 86 ms
+  YouTubeImage         : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 76 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 97 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 78 ms
+  GoogleGstatic        : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 76 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 53 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 59 ms
+  CloudflareDNS1111    :                                      | Ping: 71 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 71 ms
+  GoogleDNS8844        :                                      | Ping: Timeout
+
+=== ANALYTICS ===
+general (ALT).bat                : HTTP OK:  32, ERR:   3, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT2).bat               : HTTP OK:  32, ERR:   3, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT3).bat               : HTTP OK:  32, ERR:   3, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT4).bat               : HTTP OK:  35, ERR:   0, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT5).bat               : HTTP OK:  34, ERR:   1, UNSUP:   1, Ping OK:  15, Fail:   1
+general (ALT6).bat               : HTTP OK:  32, ERR:   3, UNSUP:   1, Ping OK:  15, Fail:   1
+general (ALT7).bat               : HTTP OK:  32, ERR:   3, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT8).bat               : HTTP OK:  11, ERR:  24, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT9).bat               : HTTP OK:  19, ERR:  16, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT10).bat              : HTTP OK:  23, ERR:  12, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT11).bat              : HTTP OK:  35, ERR:   0, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT12).bat              : HTTP OK:  27, ERR:   8, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT13).bat              : HTTP OK:  27, ERR:   8, UNSUP:   1, Ping OK:  16, Fail:   0
+general (ALT14).bat              : HTTP OK:  35, ERR:   0, UNSUP:   1, Ping OK:  15, Fail:   1
+general (EXP).bat                : HTTP OK:  15, ERR:  20, UNSUP:   1, Ping OK:  16, Fail:   0
+general (FAKE TLS AUTO ALT).bat  : HTTP OK:  23, ERR:  12, UNSUP:   1, Ping OK:  15, Fail:   1
+general (FAKE TLS AUTO ALT2).bat : HTTP OK:  16, ERR:  19, UNSUP:   1, Ping OK:  16, Fail:   0
+general (FAKE TLS AUTO ALT3).bat : HTTP OK:  23, ERR:  12, UNSUP:   1, Ping OK:  16, Fail:   0
+general (FAKE TLS AUTO ALT4).bat : HTTP OK:  23, ERR:  12, UNSUP:   1, Ping OK:  16, Fail:   0
+general (FAKE TLS AUTO).bat      : HTTP OK:  23, ERR:  12, UNSUP:   1, Ping OK:  16, Fail:   0
+general (SIMPLE FAKE ALT).bat    : HTTP OK:  11, ERR:  24, UNSUP:   1, Ping OK:  16, Fail:   0
+general (SIMPLE FAKE ALT2).bat   : HTTP OK:  23, ERR:  12, UNSUP:   1, Ping OK:  15, Fail:   1
+general (SIMPLE FAKE).bat        : HTTP OK:  15, ERR:  20, UNSUP:   1, Ping OK:  16, Fail:   0
+general.bat                      : HTTP OK:  11, ERR:  24, UNSUP:   1, Ping OK:  15, Fail:   1
+Best strategy: general (ALT11).bat

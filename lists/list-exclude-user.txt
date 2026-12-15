@@ -1,0 +1,13 @@
+domain.example.abc
+
+yostar-oversea-netsdk-logging.ap-southeast-1.log.aliyuncs.com
+yostar-oversea-client-logging.ap-southeast-1.log.aliyuncs.com
+ap-southeast-1.log.aliyuncs.com.ap-southeast-1.log.aliyuncs.com
+en-sdk-api.yostarplat.com
+gs.arknights.global
+ak-conf.arknights.global
+as.arknights.global
+ark-us-static-online.yo-star.com
+udata-api-us.open.yo-star.com
+er.ns.aliyuncs.com
+pc.crashsight.wetest.net

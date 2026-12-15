@@ -1,0 +1,41 @@
+﻿=== ZAPRET TEST REPORT ===
+Zapret     : 2.0.0
+Started    : 2026-12-06 23:17:35 +05:00
+Test type  : standard
+IPSet      : any
+Configs    : 1 of 1 tested
+Targets    : 25 per config
+Windows    : Майкрософт Windows 11 Pro (build 26300)
+PowerShell : 5.1.26100.9818
+curl       : 8.22.0 (Windows) libcurl/8.22.0 Schannel zlib/1.3.2 WinIDN WinLDAP
+
+Config: general (ALT11 2.0.0).bat (Type: standard)
+  DiscordMain          : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  DiscordGateway       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 58 ms
+  DiscordCDN           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 49 ms
+  DiscordUpdates       : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  YouTubeWeb           : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 66 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 99 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 66 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:OK    | Ping: 87 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 70 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 67 ms
+  CloudflareWeb        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 50 ms
+  CloudflareCDN        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 52 ms
+  CloudflareDNS1111    :                                      | Ping: 49 ms
+  CloudflareDNS1001    :                                      | Ping: 0 ms
+  GoogleDNS8888        :                                      | Ping: 67 ms
+  GoogleDNS8844        :                                      | Ping: 66 ms
+  MinecraftWeb         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 115 ms
+  MinecraftAuth        : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 111 ms
+  MinecraftTextures    : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 116 ms
+  MinecraftApi         : HTTP:OK    TLS1.2:OK    TLS1.3:OK    | Ping: 112 ms
+  HypixelPing          :                                      | Ping: 49 ms
+  LunarMain            : HTTP:OK    TLS1.2:ERROR TLS1.3:ERROR | Ping: 69 ms
+  LunarAuth            : HTTP:ERROR TLS1.2:ERROR TLS1.3:ERROR | Ping: 67 ms
+  LunarAssets          : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  LunarApi             : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+=== ANALYTICS ===
+general (ALT11 2.0.0).bat : HTTP OK:  45, ERR:  14, UNSUP:   1, Ping OK:  23, Fail:   2
+Best strategy: general (ALT11 2.0.0).bat
